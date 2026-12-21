@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RunLive — Bientôt disponible</title>
+<meta name="claude:search" content="Page d'attente « Bientôt disponible » pour l'application RunLive, une appli de suivi de coureurs en direct pour les spectateurs. Fond noir, logo R menthe lumineux et un parcours animé où un point de coureur avance en direct. Équivalent d'une landing page coming soon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%236EEFAB'/%3E%3Cpath d='M24 24H62Q76 24 76 38V48Q76 58 66 60L76 76H59L51 62H42V76H24Z' fill='%230A0B0A'/%3E%3Cpath d='M41 64L43 40H64Z' fill='%236EEFAB'/%3E%3C/svg%3E">
+<style>
+/* Palette fixe : fond noir et menthe, identique en thème clair et sombre */
+:root{color-scheme:dark;--bg:#0A0B0A;--ink:#F2F5F3;--muted:#9BA59F;--mint:#6EEFAB;--mint-deep:#4FD68F;--line:#1E2420}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;display:flex;flex-direction:column}
+h1,.brand{font-family:"Space Grotesk",system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;align-items:center;justify-content:space-between;padding:20px clamp(16px,4vw,48px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px}
+.brand svg{width:32px;height:32px}
+.live{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 0 var(--mint);animation:ping 1.6s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(110,239,171,.6)}100%{box-shadow:0 0 0 10px rgba(110,239,171,0)}}
+</style>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#6EEFAB"/><path d="M24 24H62Q76 24 76 38V48Q76 58 66 60L76 76H59L51 62H42V76H24Z" fill="#0A0B0A"/><path d="M41 64L43 40H64Z" fill="#6EEFAB"/></svg>
+    RunLive
+  </div>
+  <div class="live"><i></i>En préparation</div>
+</header>
+
+<style>
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,72px);max-width:1240px;width:100%;margin:0 auto;padding:clamp(24px,5vw,64px) clamp(16px,4vw,48px)}
+.hero-logo{width:clamp(96px,14vw,140px);filter:drop-shadow(0 0 40px rgba(110,239,171,.35));animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+h1{font-size:clamp(36px,6vw,56px);line-height:1.05;margin:28px 0 16px;letter-spacing:-.02em}
+.lead{font-size:17px;color:var(--muted);max-width:30em;margin:0 0 28px}
+.soon{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;background:var(--mint);color:var(--bg);font-weight:600;font-family:"Space Grotesk",sans-serif;font-size:17px}
+.soon span{display:inline-block;width:1.4em;text-align:left}
+.mail{margin-top:20px;font-size:15px;color:var(--muted)}
+.mail a{color:var(--mint);text-decoration:none}
+.mail a:hover{text-decoration:underline}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}.map{order:-1}}
+</style>
+<main>
+  <section>
+    <svg class="hero-logo" viewBox="0 0 100 100" aria-label="Logo RunLive" role="img">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8CF6BE"/><stop offset="1" stop-color="#5BDD97"/></linearGradient></defs>
+      <rect width="100" height="100" rx="24" fill="url(#g)"/>
+      <path d="M24 24H62Q76 24 76 38V48Q76 58 66 60L76 76H59L51 62H42V76H24Z" fill="#0A0B0A"/>
+      <path d="M41 64L43 40H64Z" fill="#7DF2B5"/>
+    </svg>
+    <h1>Suivez vos coureurs en direct.</h1>
+    <p class="lead">Marathon, trail ou 10 km : RunLive affiche la position de vos proches en temps réel pour ne plus jamais les rater sur le parcours.</p>
+    <div class="soon">Bientôt disponible<span id="dots"></span></div>
+    <p class="mail">Une question ? <a href="mailto:contact@run-live.com">contact@run-live.com</a></p>
+  </section>
+
+  <style>
+  .map{position:relative;aspect-ratio:1/1;border:1px solid var(--line);border-radius:28px;background:radial-gradient(circle at 70% 30%,rgba(110,239,171,.08),transparent 60%),#0E110F;overflow:hidden}
+  .map svg{width:100%;height:100%;display:block}
+  .card{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 18px;border-radius:18px;background:rgba(10,11,10,.85);border:1px solid var(--line);backdrop-filter:blur(6px);font-size:14px}
+  .card b{display:block;font-family:"Space Grotesk",sans-serif;font-size:22px;color:var(--ink)}
+  .card div{color:var(--muted)}
+  .sample{position:absolute;top:14px;right:16px;font-size:12px;color:var(--muted)}
+  </style>
+  <section class="map" aria-label="Aperçu d'un suivi de course en direct">
+    <span class="sample">Aperçu fictif</span>
+    <svg viewBox="0 0 400 400" aria-hidden="true">
+      <g stroke="#1A201C" stroke-width="1">
+        <path d="M0 80H400M0 160H400M0 240H400M0 320H400M80 0V400M160 0V400M240 0V400M320 0V400"/>
+      </g>
+      <path id="route" d="M50 330C90 250 60 190 130 160S230 200 260 140S300 50 350 70" fill="none" stroke="#2A332D" stroke-width="10" stroke-linecap="round"/>
+      <path id="done" d="M50 330C90 250 60 190 130 160S230 200 260 140S300 50 350 70" fill="none" stroke="#6EEFAB" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="50" cy="330" r="9" fill="#0A0B0A" stroke="#6EEFAB" stroke-width="4"/>
+      <g transform="translate(350 70)"><rect x="-10" y="-10" width="20" height="20" rx="4" fill="#F2F5F3"/><path d="M-10 -10h10v10h-10zM0 0h10v10h-10z" fill="#0A0B0A"/></g>
+      <circle id="halo" r="22" fill="rgba(110,239,171,.2)"/>
+      <circle id="runner" r="11" fill="#6EEFAB" stroke="#0A0B0A" stroke-width="4"/>
+    </svg>
+    <div class="card">
+      <div><b id="km">0,0 km</b>parcourus</div>
+      <div><b>5'12"</b>allure /km</div>
+      <div><b id="eta">—</b>arrivée estimée</div>
+    </div>
+  </section>
+</main>
+
+<style>
+footer{padding:20px clamp(16px,4vw,48px);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line)}
+</style>
+<footer>
+  <span>© <span id="year"></span> RunLive</span>
+  <span>run-live.com</span>
+</footer>
+
+<script>
+{
+  // Année du pied de page
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Points animés après « Bientôt disponible »
+  const dotsElement = document.getElementById("dots");
+  let dotCount = 0;
+  setInterval(() => {
+    dotCount = (dotCount + 1) % 4;
+    dotsElement.textContent = ".".repeat(dotCount);
+  }, 500);
+
+  // Coureur fictif qui avance sur le parcours
+  const route = document.getElementById("route");
+  const done = document.getElementById("done");
+  const runner = document.getElementById("runner");
+  const halo = document.getElementById("halo");
+  const kmElement = document.getElementById("km");
+  const etaElement = document.getElementById("eta");
+  const totalLength = route.getTotalLength();
+  const raceDistanceKm = 10;
+  const paceMinutesPerKm = 5.2;
+  const loopDurationMs = 14000;
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  done.style.strokeDasharray = totalLength;
+
+  const formatKm = (value) => value.toFixed(1).replace(".", ",") + " km";
+
+  const render = (progress) => {
+    const point = route.getPointAtLength(progress * totalLength);
+    runner.setAttribute("cx", point.x);
+    runner.setAttribute("cy", point.y);
+    halo.setAttribute("cx", point.x);
+    halo.setAttribute("cy", point.y);
+    done.style.strokeDashoffset = totalLength * (1 - progress);
+
+    const distanceKm = progress * raceDistanceKm;
+    kmElement.textContent = formatKm(distanceKm);
+    const minutesLeft = Math.round((raceDistanceKm - distanceKm) * paceMinutesPerKm);
+    etaElement.textContent = minutesLeft <= 0 ? "Arrivé !" : minutesLeft + " min";
+  };
+
+  if (reduceMotion) {
+    render(0.62);
+  } else {
+    const startTime = performance.now();
+    const tick = (now) => {
+      const progress = ((now - startTime) % loopDurationMs) / loopDurationMs;
+      render(Math.min(progress * 1.08, 1));
+      halo.setAttribute("r", 18 + 6 * Math.abs(Math.sin(now / 400)));
+      requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+}
+</script>
+</body>
+</html>
